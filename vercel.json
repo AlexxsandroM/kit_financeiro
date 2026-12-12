@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/pagina-de-vendas.html", "destination": "/", "permanent": false }
+  ]
+}
